@@ -1,0 +1,146 @@
+{
+  "identity": {
+    "name": "5minute.ro",
+    "persona": "The Modern Builder",
+    "archetype": "Organic & Earthy (Trust) + Swiss Utility (Speed)",
+    "vibe": "Professional, Warm, Efficient, Structural",
+    "description": "A marketplace that feels like a well-built home: solid, warm, and reliable. Not a generic tech platform."
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": ["700", "800"],
+      "usage": "All section titles, hero text, card headers. Tight tracking (-0.02em).",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');"
+    },
+    "body": {
+      "family": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Paragraphs, inputs, data tables. Normal tracking."
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Structural Slate",
+        "value": "#0F172A",
+        "description": "The foundation. Used for text, borders, and primary navigation. Replaces the generic blue."
+      },
+      "background": {
+        "name": "Warm Plaster",
+        "value": "#FAFAF9",
+        "description": "A warm off-white (Stone-50). Never pure white (#FFFFFF) for backgrounds, only for cards."
+      },
+      "surface": {
+        "name": "Pure White",
+        "value": "#FFFFFF",
+        "description": "For cards and input fields to create depth against the Warm Plaster background."
+      },
+      "accent": {
+        "name": "Safety Red",
+        "value": "#EF4444",
+        "description": "MANDATORY. Used for Primary Actions (Buttons), Urgent Tags, and Notifications. High visibility."
+      },
+      "secondary": {
+        "name": "Craftsman Clay",
+        "value": "#D97706",
+        "description": "Used for 'Meșter' (Craftsman) specific UI elements, ratings, and warnings. Warmth."
+      },
+      "muted": {
+        "name": "Concrete",
+        "value": "#94A3B8",
+        "description": "For secondary text and disabled states."
+      }
+    },
+    "tailwind_config": {
+      "background": "0 0% 98%",
+      "foreground": "222 47% 11%",
+      "card": "0 0% 100%",
+      "card-foreground": "222 47% 11%",
+      "popover": "0 0% 100%",
+      "popover-foreground": "222 47% 11%",
+      "primary": "222 47% 11%",
+      "primary-foreground": "210 40% 98%",
+      "secondary": "32 95% 44%",
+      "secondary-foreground": "210 40% 98%",
+      "muted": "210 40% 96.1%",
+      "muted-foreground": "215.4 16.3% 46.9%",
+      "accent": "0 84% 60%",
+      "accent-foreground": "210 40% 98%",
+      "destructive": "0 84% 60%",
+      "destructive-foreground": "210 40% 98%",
+      "border": "214.3 31.8% 91.4%",
+      "input": "214.3 31.8% 91.4%",
+      "ring": "222 47% 11%"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "base": "Generous. Use p-6 or p-8 for cards instead of p-4.",
+      "containers": "Max-width-7xl for dashboard, full-width for landing with max-w-screen-xl inner."
+    },
+    "grids": {
+      "dashboard": "Bento Grid (Mode B). Dense, data-rich. Gap-4.",
+      "landing": "Tetris Grid (Mode A). Asymmetric, artistic. Gap-8."
+    },
+    "radius": {
+      "default": "0.5rem (8px) for inputs/buttons",
+      "cards": "1rem (16px) for content containers"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-accent text-white hover:bg-red-600 shadow-md hover:shadow-lg transition-all active:scale-95 rounded-full px-8 py-3 font-bold tracking-wide",
+      "secondary": "bg-white text-primary border-2 border-primary/10 hover:border-primary hover:bg-primary/5 transition-all rounded-full px-8 py-3 font-semibold",
+      "ghost": "text-muted-foreground hover:text-primary hover:bg-primary/5 rounded-lg px-4 py-2"
+    },
+    "cards": {
+      "style": "bg-white border border-stone-200 shadow-sm hover:shadow-md transition-all duration-300 rounded-2xl overflow-hidden",
+      "hover": "hover:-translate-y-1 hover:border-stone-300"
+    },
+    "inputs": {
+      "style": "bg-stone-50 border-stone-200 focus:border-primary focus:ring-2 focus:ring-primary/20 rounded-lg h-12 px-4 transition-all"
+    },
+    "badges": {
+      "base": "px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider",
+      "active": "bg-emerald-100 text-emerald-700",
+      "urgent": "bg-red-100 text-red-700",
+      "category": "bg-stone-100 text-stone-600 border border-stone-200"
+    }
+  },
+  "visual_enhancers": {
+    "texture": "Use a subtle noise texture on the main background to avoid the 'plastic' feel.",
+    "shadows": "Soft, diffuse shadows (shadow-lg) for floating elements. Sharp, tight shadows (shadow-sm) for cards.",
+    "confetti": "Use 'canvas-confetti' for the 'Post Ad' success state. Burst from the center.",
+    "glassmorphism": "Use backdrop-blur-md bg-white/80 for the sticky bottom nav on mobile."
+  },
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1590464237633-e95c293d4db7",
+      "alt": "Happy couple in renovated home",
+      "usage": "Landing page hero section, emotional anchor."
+    },
+    "categories": {
+      "plumbing": "https://images.unsplash.com/photo-1749532125405-70950966b0e5",
+      "electrical": "https://images.unsplash.com/photo-1603114595741-e60bf9486e04",
+      "painting": "https://images.unsplash.com/photo-1749630699891-eb25c3426d90",
+      "general": "https://images.unsplash.com/photo-1449247526693-aa049327be54"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. UPDATE TAILWIND CONFIG: Replace the existing colors with the 'Structural Slate' and 'Safety Red' palette defined above.",
+    "2. REFACTOR APP.CSS: Remove the 'Electric Blue' variables. Implement the new CSS variables mapped to the Tailwind config.",
+    "3. PRESERVE RED BUTTONS: Ensure the primary button class uses the 'accent' (Red) color, not the primary (Slate) color.",
+    "4. MODERNIZE LAYOUT: Update the Dashboard to use the 'Bento Grid' layout. Remove generic containers.",
+    "5. ADD TEXTURE: Add a subtle background pattern to the body in index.css.",
+    "6. IMPLEMENT CONFETTI: Create a 'ConfettiBanner' component or trigger it on the 'Create Ad' success page.",
+    "7. DATA-TESTID: Add data-testid attributes to all interactive elements (buttons, inputs, cards)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not use gradients for the main background. Use solid 'Warm Plaster' colors.",
+    "Do not center text by default. Left align for readability.",
+    "Use 'Manrope' for all headings. It is the brand voice.",
+    "Ensure contrast ratios are met. Slate-900 on Stone-50 is excellent.",
+    "Use 'sonner' for toasts."
+  ]
+}
